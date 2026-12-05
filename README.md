@@ -30,7 +30,3 @@ Languages and Tools:
   <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="aws" width="40" height="40"/>
   <img src="https://www.vectorlogo.zone/logos/docker/docker-icon.svg" alt="docker" width="40" height="40"/>
 </p>
-
-<p align="left">
-  <a href="https://github.com/guillaumefrd?tab=repositories"><img src="https://github-readme-stats.vercel.app/api?username=guillaumefrd&count_private=true&show_icons=true&hide=issues" alt="github readme stats" height="156"/></a>
-</p>
