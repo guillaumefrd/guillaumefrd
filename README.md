@@ -10,15 +10,15 @@
 <br />
 <br />
 
-I'm [Guillaume Fradet](https://guillaume-fradet.com), an AI engineer based in Paris, France. 
+I'm [Guillaume Fradet](https://guillaume-fradet.com), a French AI engineer based in Paris, building AI for healthcare and life sciences.
 
 I like to build things and push the boundaries of what's possible with AI!
 
 Currently working at:
-- [Matrix One](https://matrixone.health/) as an AI engineer, building AI agents and LLM-powered workflows to support Quality Assurance & Regulatory Affairs professionals.
+- [Matrix One](https://matrixone.health/) as Head of AI (previously Senior AI Engineer), leading the team behind the AI agents and LLM-powered workflows built into compliance software used by 500+ life sciences companies, helping engineers and Quality Assurance & Regulatory Affairs professionals.
 
 Previously worked at:
-- [AZmed](https://azmed.co/) for 4 years as one of the pioneering deep learning researchers, where we use AI to detect abnormalities on X-rays.
+- [AZmed](https://azmed.co/) for 4 years as one of the pioneering deep learning researchers, building Rayvolve, a CE/FDA-certified AI solution that detects abnormalities on X-rays, used in 500+ medical centers across 50 countries.
 
 Languages and Tools:
 
@@ -27,7 +27,8 @@ Languages and Tools:
   <img src="https://www.vectorlogo.zone/logos/python/python-icon.svg" alt="python" width="40" height="40"/> 
   <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> 
   <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/>
-  <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/>
+  <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="aws" width="40" height="40"/>
+  <img src="https://www.vectorlogo.zone/logos/docker/docker-icon.svg" alt="docker" width="40" height="40"/>
 </p>
 
 <p align="left">
